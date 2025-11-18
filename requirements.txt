@@ -1,0 +1,35 @@
+# Django E-Commerce Application Dependencies
+
+# Core Framework
+Django==3.2.3
+
+# API Framework
+django-ninja==0.22.2
+
+# Image Processing
+Pillow==10.0.0
+
+# Database (SQLite is built into Python)
+# For production, consider:
+# psycopg2-binary==2.9.6  # PostgreSQL
+# mysqlclient==2.2.0      # MySQL
+
+# Optional Development Tools
+# Uncomment these for development:
+
+# django-debug-toolbar==4.1.0        # Debugging
+# django-extensions==3.2.3           # Useful management commands
+# ipython==8.14.0                    # Better Python shell
+# black==23.7.0                      # Code formatting
+# flake8==6.0.0                      # Code linting
+# pylint==2.17.5                     # Code analysis
+# coverage==7.2.7                    # Test coverage
+
+# Optional Production Tools
+# Uncomment these for production:
+
+# gunicorn==21.2.0                   # WSGI server
+# django-cors-headers==4.2.0         # CORS support
+# python-decouple==3.8               # Environment variable management
+# whitenoise==6.5.0                  # Static file serving
+# sentry-sdk==1.28.1                 # Error tracking
